@@ -11,14 +11,14 @@ def chatbot():
             print("Bot: I'm a basic bot, nice to meet you!")
         elif user_input == "bye":
             print("Bot: Goodbye!")
-         elif user_input == "owner details":
-             print("Bot: 'Name = Tushar'
-                         'location = Haryana'
-                         'connect via ='
-                         "1. instagaram = @yadav_tushar157
-                         2. linkiden = https://www.linkedin.com/in/tushar-44b58740b
-                         3. Github =https://github.com/tushar-de-coder " ")
+        elif user_input == "owner details":
+            print(" Bot: Name = Tushar","   "
+                "location = Haryana ",
+                "connect via = ",
+                "1. instagaram = @yadav_tushar157 ", 
+                "2. linkiden = https://www.linkedin.com/in/tushar-44b58740b ",
+                "3. Github =https://github.com/tushar-de-coder .")
             break
         else:
-            print("Bot: Try 'hello', 'how are you', 'bye', 'help', 'name', or 'time','owner details'")
+            print("Bot: Try 'hello', 'how are you', 'bye', 'help', 'name', or 'owner details'.")
 chatbot()
